@@ -1,0 +1,17 @@
+version: "3.1.1"
+display_name: "保标·烟草招采天眼"
+display_name_en: "Tobacco Procurement Radar"
+short_description: "检索烟草行业招标、中标及采购意向"
+description: "发现烟叶生产收购、烟草生产设备与辅料、包装物流、信息化及工程运维采购线索。默认全国近30天只看接口首页；列表快速筛选，按需深度核验公告原文。"
+default_prompt: "使用 $tobacco-procurement-radar 检索烟草行业采购机会，默认全国近30天只看接口第1页；快速列表后按需核验用户选定的公告。"
+examples_zh:
+  - "查近30天全国烟叶收购、烟叶生产相关招标公告。"
+  - "找卷烟厂生产设备、包装材料和物流服务采购机会。"
+  - "分析近6个月烟草行业招采的地区、品类和预算变化。"
+examples_en:
+  - "Find nationwide tobacco-leaf procurement notices from the past 30 days."
+  - "Search for cigarette-factory equipment, packaging, and logistics tenders."
+  - "Analyze six months of tobacco procurement trends by region, category, and budget."
+interface:
+  display_name: "保标·烟草招采天眼"
+  default_prompt: "使用 $tobacco-procurement-radar 检索烟草行业公开招采机会。"
